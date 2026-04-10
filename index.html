@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Drone LiDAR Survey Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f4f7fb;
+}
+header {
+  background: linear-gradient(120deg, #1a73e8, #00bcd4);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+  animation: fadeIn 2s ease;
+}
+h1 { font-size: 40px; }
+section {
+  padding: 40px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: translateY(-10px);
+}
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+.workflow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+.step {
+  background: #fff;
+  padding: 10px 15px;
+  border-radius: 20px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  animation: fadeUp 1s ease;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  color: gray;
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>DJI Matrice 350 + LiAir X3H</h1>
+  <p>Professional LiDAR Drone Survey Workflow</p>
+</header>
+
+<section>
+  <h2>Survey Workflow</h2>
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1508612761958-e931c4c9c9c7" alt="planning">
+      <h3>Pre-Survey Planning</h3>
+      <p>Define AOI, permissions, accuracy requirements and mission plan.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581091870627-3b5f4a9f0d1c" alt="equipment">
+      <h3>Equipment Setup</h3>
+      <p>Mount LiAir X3H, calibrate sensors and check firmware.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1602524819176-2c6d4b4c9d3e" alt="gcp">
+      <h3>Ground Control</h3>
+      <p>Place and measure GCPs using GNSS equipment.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f" alt="rtk">
+      <h3>RTK Setup</h3>
+      <p>Configure base station or NTRIP corrections.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1473968512647-3e447244af8f" alt="flight">
+      <h3>Flight Execution</h3>
+      <p>Perform flight and capture LiDAR data efficiently.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71" alt="processing">
+      <h3>Data Processing</h3>
+      <p>Generate point cloud, classify and create outputs.</p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2 style="text-align:center">Workflow Overview</h2>
+  <div class="workflow">
+    <div class="step">Plan</div>
+    <div class="step">Setup</div>
+    <div class="step">GCP</div>
+    <div class="step">RTK</div>
+    <div class="step">Fly</div>
+    <div class="step">Process</div>
+    <div class="step">Validate</div>
+    <div class="step">Deliver</div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Drone Survey Guide
+</footer>
+
+</body>
+</html>
